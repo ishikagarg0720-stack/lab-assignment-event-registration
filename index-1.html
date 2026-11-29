@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Event Registration</title>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header id="home">
+    <h1>Annual College Fest - TechNova 2026</h1>
+    <p>Welcome to our annual college fest! Join us for exciting technical competitions, fun games, and cultural events.</p>
+  </header>
+
+  <hr>
+
+  <!-- Navigation Section -->
+  <nav>
+    <a href="#home">Home</a> |
+    <a href="#about">About Event</a> |
+    <a href="#schedule">Schedule</a> |
+    <a href="#registration">Registration</a>
+  </nav>
+
+  <hr>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- About Event Section -->
+    <section id="about">
+      <h2>About Event</h2>
+      <img src="https://picsum.photos/500/200" alt="College Event Banner" width="500" height="200">
+      <p>Activities included in the program:</p>
+      <ul>
+        <li>Web Development Contest</li>
+        <li>Coding and Debugging</li>
+        <li>Tech Quiz</li>
+        <li>Cultural Dance and Music</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <!-- Schedule Table Section -->
+    <section id="schedule">
+      <h2>Event Schedule</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+          <th>Event Name</th>
+          <th>Date</th>
+          <th>Time</th>
+          <th>Venue</th>
+        </tr>
+        <tr>
+          <td>Web Development Contest</td>
+          <td>10 Dec 2026</td>
+          <td>10:00 AM</td>
+          <td>Computer Lab 1</td>
+        </tr>
+        <tr>
+          <td>Tech Quiz</td>
+          <td>10 Dec 2026</td>
+          <td>02:00 PM</td>
+          <td>Seminar Hall</td>
+        </tr>
+        <tr>
+          <td>Cultural Program</td>
+          <td>11 Dec 2026</td>
+          <td>04:00 PM</td>
+          <td>Main Auditorium</td>
+        </tr>
+      </table>
+    </section>
+
+    <hr>
+
+    <!-- Registration Form Section -->
+    <section id="registration">
+      <h2>Event Registration Form</h2>
+      <form>
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label><br><br>
+
+        <label for="course">Course / Department:</label><br>
+        <select id="course" name="course">
+          <option value="btech">B.Tech CSE</option>
+          <option value="bca">BCA</option>
+          <option value="bsc">B.Sc IT</option>
+          <option value="bba">BBA</option>
+        </select><br><br>
+
+        <label>Select Events:</label><br>
+        <input type="checkbox" id="ev1" name="event" value="Web Dev">
+        <label for="ev1">Web Development</label><br>
+        <input type="checkbox" id="ev2" name="event" value="Quiz">
+        <label for="ev2">Tech Quiz</label><br>
+        <input type="checkbox" id="ev3" name="event" value="Cultural">
+        <label for="ev3">Cultural Program</label><br><br>
+
+        <label for="msg">Message / Comments:</label><br>
+        <textarea id="msg" name="msg" rows="4" cols="35"></textarea><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </form>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>& copy; 2026 College Event Committee. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
